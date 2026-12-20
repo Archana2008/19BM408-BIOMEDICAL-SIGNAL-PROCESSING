@@ -63,13 +63,12 @@ The steps involved are:
 7.	Verify whether the filter satisfies the given constraints.
 
 # MATLAB CODE :
-<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/041c6fad-4b10-4d57-93c5-f671bbc91a81" />
-<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/d188801c-01f0-42fb-83aa-15cd8fa0e8d5" />
-<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/732ff52f-bac7-4148-bd4c-617eae3243e4" />
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/4d04e51e-2310-4d19-9b0e-27c0a992ae93" />
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/ac7ebdee-33fd-4e0a-b66f-0a152ee6b6e9" />
 
 
 # OUTPUT GRAPH :
-<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/56881649-1891-4abc-82e4-c7caa6e11946" />
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/afa1f6b3-cc5d-45df-a157-a0118f882a76" />
 
 
 # RESULT:
