@@ -49,13 +49,14 @@ Key Features of DIT-FFT :
 7)Stop the program
 
 # MATLAB CODE:
-<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/525d2d06-9a64-4c81-b95f-215c6abb50c4" />
-
-<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/8d42bd83-1239-4383-8206-cb56091e3f1b" />
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/357c7845-e4c5-4023-b9b8-7c4fa569071a" />
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/4bba36e4-9ff5-4f8a-a3d0-f8f4bf27c63b" />
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/f13959d3-1064-429a-ba6e-6c01659f4f5a" />
 
 
 # OUTPUT GRAPH :
-<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/444e0ea5-1a17-4e5a-be9b-4dba7c8fa111" />
+
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/caddb666-4eb9-42ad-9321-be57462f6c1a" />
 
 
 # RESULT:
