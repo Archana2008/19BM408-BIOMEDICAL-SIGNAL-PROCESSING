@@ -51,12 +51,12 @@ Twiddle factors are applied after subtraction
 6)Stop the program
 
 # MATLAB CODE :
-<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/36fb41ec-934b-446c-892a-445c6588f723" />
-
-<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/b76eb551-6de2-4145-bdc9-3170c3261440" />
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/e0619f8f-6c1e-47ab-b4ea-a7ed9fb2a6b8" />
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/1fa72d6c-8dad-46cb-8f85-2bc1402b44b1" />
 
 # OUTPUT GRAPH :
-<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/b2fda684-7b17-470c-a63d-3d90c8398441" />
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/e0918eac-32a7-42fd-914f-c85546a0e974" />
+
 
 
 # RESULT :
